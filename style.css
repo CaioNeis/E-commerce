@@ -1,3 +1,4 @@
+@charset "UTF-8";
 @import url("https://fonts.googleapis.com/css2?family=Spartan:wght@100;200;300;400;500;600;700;800;900&display=swap");
 * {
   margin: 0;
@@ -8,7 +9,7 @@
 }
 /* * {
     outline: 1px solid rgb(255, 1, 1);
-} */
+} */ 
 html {
   scroll-behavior: smooth;
 }
@@ -98,6 +99,11 @@ p {
     left: 20px;
     bottom: -5px;
     transition: .3s;
+}
+#mobile {
+    display: flex;
+    align-items: center;
+    display: none;
 }
 
 /* Home page */
@@ -463,4 +469,108 @@ p {
     background-color: #ffffff;
 }
 
+#footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+#footer .col {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+#footer .logo {
+    margin-bottom: 30px;
+}
+#footer h4 {
+    font-size: 16px;
+    padding-bottom: 20px;
+}
+#footer p {
+    font-size: 14px;
+    margin-bottom: 8px;
 
+}
+#footer a {
+    font-size: 16px;
+    text-decoration: none;
+    color: #222;
+    margin-bottom: 15px;
+}
+#footer a:hover {
+    text-decoration: underline;
+}
+
+#footer .follow span {
+    color: #222;
+    padding-right: 20px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#footer .install .row img {
+    border: solid 2px #088178;
+    border-radius: 5px;
+    margin: 15px 0px;
+
+}
+
+.copyright {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+
+/* MEDIA QUERIES */
+
+@media (max-width: 1080px) {
+    #navbar {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        position: fixed;
+        top: 0px;
+        right: -300px;
+        height: 40vh;
+        width: 300px;
+        background-color: #e3e6f3;
+        box-shadow: 0px 40px 60px rgb(0, 0, 0, 0.1);
+        padding: 80px 0px 0px 10px;
+        transition: 0.5s;
+
+    }
+    #navbar li {
+        margin-bottom: 25px;
+    }
+
+    #navbar.active {
+    right: 0px;
+}
+
+    #mobile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 25px;
+}
+    #mobile span {
+        color: #222;
+    }
+
+    #close {
+        position: absolute;
+        top: 30px;
+        left: 30px;
+    }
+    #close span {
+        font-size: 25px;
+    }
+
+
+
+    /* Teste */
+    #hero {
+
+}
