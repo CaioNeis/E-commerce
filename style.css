@@ -393,22 +393,3 @@ p {
     font-weight: bold;
 }
 
-
-#none {
-    background: url("imagens/b14.png") #031E41;
-    display: flex;
-    justify-content: center;
-    height: 15vh;
-    padding: 50px 0px;
-    gap: 0px 100px;
-
-
-    margin-bottom: 200px;
-}
-.none {
-    display: flex;
-    flex-direction: column;
-
-    color: white;
-    font-size: 25px;
-}
